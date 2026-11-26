@@ -1,0 +1,35 @@
+q8.mp3   [A1]   Bonjour, je m'appelle Sophie. J'ai vingt-cinq ans.
+q9.mp3   [A1]   Il est huit heures du matin.
+q18.mp3   [A2]   Excusez-moi, pour aller à la gare, c'est tout droit, puis la deuxième rue à gauche.
+q19.mp3   [A2]   Je voudrais réserver une table pour quatre personnes, demain soir, à dix-neuf heures trente.
+q28.mp3   [B1]   Le train de Lyon est retardé de vingt minutes en raison d'un problème technique. Nous vous prions de nous excuser.
+q29.mp3   [B1]   Moi, je préfère travailler à la maison, parce que je gagne du temps sur les transports et je suis plus concentré.
+q38.mp3   [B2]   Malgré les prévisions pessimistes, le taux de chômage a légèrement baissé ce trimestre, ce qui a surpris les économistes.
+q39.mp3   [B2]   J'aurais aimé t'accompagner, mais j'ai dû rester au bureau pour terminer un rapport urgent.
+q49.mp3   [C1]   Il va sans dire que cette réforme, aussi ambitieuse soit-elle, se heurtera à de vives résistances.
+q50.mp3   [C1]   Certes, les résultats sont encourageants, mais il serait prématuré d'en tirer des conclusions définitives.
+q82.mp3   [A1]   Je voudrais un café, s'il vous plaît.
+q83.mp3   [A1]   Aujourd'hui, c'est mercredi.
+q84.mp3   [A1]   J'ai trois frères et une sœur.
+q85.mp3   [A1]   Le livre coûte douze euros.
+q86.mp3   [A1]   Je travaille dans une banque.
+q118.mp3   [A2]   Le prochain train pour Marseille part à quatorze heures dix, quai numéro trois.
+q119.mp3   [A2]   Il pleut beaucoup à Lille, mais demain il fera beau à Nice.
+q120.mp3   [A2]   Je suis désolé, je suis en retard. Il y avait beaucoup de circulation.
+q121.mp3   [A2]   Mon rendez-vous chez le dentiste est jeudi à quinze heures.
+q122.mp3   [A2]   Pour aller à l'hôtel, prenez le bus numéro douze et descendez à la place de la Mairie.
+q154.mp3   [B1]   Désolé, le vol pour Madrid est annulé. Les passagers sont priés de se présenter au guichet.
+q155.mp3   [B1]   J'ai fini mon master l'an dernier et je cherche un emploi dans le marketing.
+q156.mp3   [B1]   Si vous voulez un remboursement, vous devez garder votre ticket de caisse.
+q157.mp3   [B1]   Ce week-end, il y aura du soleil le samedi, mais de la pluie le dimanche.
+q158.mp3   [B1]   Je ne pourrai pas venir à la réunion de lundi, mais je vous enverrai mon rapport par mail.
+q190.mp3   [B2]   Contrairement à ce que l'on pensait, les loyers n'ont pas augmenté cette année.
+q191.mp3   [B2]   Je vous rappelle que la date limite pour déposer le dossier est reportée au trente et un mai.
+q192.mp3   [B2]   Elle a refusé le poste, non pas par manque d'intérêt, mais parce que le salaire était trop bas.
+q193.mp3   [B2]   Les experts s'accordent à dire que le réchauffement climatique s'accélère.
+q194.mp3   [B2]   Faute de moyens, l'association a dû renoncer à son projet de voyage.
+q226.mp3   [C1]   Quand bien même l'accord serait signé, son application resterait incertaine.
+q227.mp3   [C1]   Nul n'est censé ignorer la loi, mais combien la connaissent réellement ?
+q228.mp3   [C1]   Ce n'est qu'au terme de longues négociations que les parties sont parvenues à un compromis.
+q229.mp3   [C1]   Elle a démissionné de son poste, au grand dam de ses collègues.
+q230.mp3   [C1]   Force est de constater que les mesures adoptées n'ont guère porté leurs fruits.
